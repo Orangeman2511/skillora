@@ -6,8 +6,8 @@
 
 Skillora helps a student go from *"I'm not sure what to do"* to a clear, trackable plan for **any career in the world**, from software engineer to doctor, lawyer, designer, pilot, CA or IAS officer.
 
-**Demo video:** _https://drive.google.com/file/d/1Q_V-X63ojdOykaK7VcvWXoB6LcNHOCj6/view?usp=sharing
-**Live site:** _https://skillora-production-2d8c6689.up.railway.app/
+**Demo video:** https://drive.google.com/file/d/1Q_V-X63ojdOykaK7VcvWXoB6LcNHOCj6/view?usp=sharing
+**Live site:** https://skillora-production-2d8c6689.up.railway.app/
 
 ---
 
