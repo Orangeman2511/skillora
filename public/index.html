@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skillora · Your AI career mentor</title>
+  <meta name="description" content="Skillora finds the careers that fit you, checks your skills, plans your route week by week and finds live courses, competitions, hackathons and internships.">
+  <meta name="theme-color" content="#12D6D9">
+  <link rel="icon" href="/img/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+  <script type="module" src="/js/main.js"></script>
+</head>
+<body>
+  <div id="boot" class="boot"><img src="/img/logo.png" alt=""><p>Loading Skillora…</p></div>
+
+  <!-- ================= LANDING ================= -->
+  <div id="landing" hidden>
+    <header class="lnav">
+      <a class="brand" href="#top"><img src="/img/logo.png" alt=""><span>Skillora</span></a>
+      <nav aria-label="Sections"><a href="#how">How it works</a><a href="#fields">Every field</a><a href="#demo">See it in action</a></nav>
+      <button class="btn btn-dark js-scroll-signin">Sign in</button>
+    </header>
+
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <h1>Find your career. <span class="grad-text">Build the skills.</span> Get there.</h1>
+        <p class="lede">Skillora is your AI career mentor. It learns what you love and what you know, suggests careers that fit, plans your learning week by week, and finds live courses, competitions, hackathons and internships for you.</p>
+        <div class="signin-box" id="signin-box">
+          <div class="auth-tabs" role="tablist">
+            <button type="button" role="tab" aria-selected="true" data-mode="login">Sign in</button>
+            <button type="button" role="tab" aria-selected="false" data-mode="signup">Create account</button>
+          </div>
+          <form id="auth-form" novalidate>
+            <input class="input" id="a-name" placeholder="Your name" autocomplete="name" hidden>
+            <input class="input" id="a-email" type="email" placeholder="Email" autocomplete="email" required>
+            <div class="pw-wrap"><input class="input" id="a-pass" type="password" placeholder="Password" autocomplete="current-password" required><button type="button" class="eye" data-for="a-pass" aria-label="Show password" title="Show password"></button></div>
+            <div class="pw-meter" id="a-meter" hidden></div>
+            <button type="button" class="link-btn" id="forgot-link">Forgot password?</button>
+            <p class="g-note" id="a-msg" hidden></p>
+            <button class="btn btn-grad" type="submit" id="a-submit">Sign in</button>
+          </form>
+          <form id="reset-form" novalidate hidden>
+            <h3 class="reset-title">Reset your password</h3>
+            <p class="fine" id="r-help">Enter your account email and we'll send you a 6-digit code.</p>
+            <input class="input" id="r-email" type="email" placeholder="Email" autocomplete="email">
+            <div id="r-step2" hidden>
+              <label class="fine" for="r-code">6-digit code</label>
+              <input class="input otp" id="r-code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="••••••">
+              <div class="pw-wrap"><input class="input" id="r-pass" type="password" placeholder="New password" autocomplete="new-password"><button type="button" class="eye" data-for="r-pass" aria-label="Show password" title="Show password"></button></div>
+              <div class="pw-meter" id="r-meter"></div>
+              <div class="pw-wrap"><input class="input" id="r-pass2" type="password" placeholder="Repeat new password" autocomplete="new-password"><button type="button" class="eye" data-for="r-pass2" aria-label="Show password" title="Show password"></button></div>
+              <p class="pw-match" id="r-match" hidden></p>
+            </div>
+            <p class="g-note" id="r-msg" hidden></p>
+            <button class="btn btn-grad" type="submit" id="r-submit">Send code</button>
+            <div class="reset-links"><button type="button" class="link-btn" id="r-resend" hidden>Resend code</button><button type="button" class="link-btn" id="r-back">Back to sign in</button></div>
+          </form>
+          <div class="or"><span>or</span></div>
+          <button class="btn btn-outline js-guest">Continue as guest</button>
+          <p class="fine">Guest mode saves nothing. Create a free account to keep your plan and chat history.</p>
+        </div>
+      </div>
+      <div class="hero-map" aria-hidden="true">
+        <svg id="hero-svg" viewBox="0 0 600 540" preserveAspectRatio="xMidYMid meet"></svg>
+      </div>
+    </section>
+
+    <section class="how" id="how">
+      <h2>From “not sure” to a clear plan in six steps</h2>
+      <ol class="steps">
+        <li style="--c:var(--teal)"><h3>Tell us about you</h3><p>Two minutes of questions about your studies, interests and skills.</p></li>
+        <li style="--c:var(--blue)"><h3>Discover careers</h3><p>Careers from any field, ranked by how well they fit you, with live info.</p></li>
+        <li style="--c:var(--violet)"><h3>Check your skills</h3><p>A short AI quiz shows your strengths and the gaps to close.</p></li>
+        <li style="--c:var(--pink)"><h3>Get your roadmap</h3><p>A week-by-week plan sized to your free time, with free resources.</p></li>
+        <li style="--c:var(--amber)"><h3>Grab opportunities</h3><p>Live competitions, hackathons, courses and internships, with links checked.</p></li>
+        <li style="--c:var(--green)"><h3>Track and practise</h3><p>Tick off tasks, see your progress and practise interviews.</p></li>
+      </ol>
+    </section>
+
+    <section class="fields" id="fields">
+      <h2>Every career, not just tech</h2>
+      <p class="section-lede">Doctor or data scientist, lawyer or game designer, pilot or chef: ask about any career in the world and get current, practical guidance.</p>
+      <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+    </section>
+
+    <section class="sample" id="demo">
+      <h2>Ask anything, about any career</h2>
+      <p class="section-lede">Real questions students ask, and the kind of answer Skillora gives: personal, step by step, with live links you can open. Tap a question to see.</p>
+      <div class="demo">
+        <div class="demo-qs" id="demo-qs"></div>
+        <div class="demo-chat" id="demo-chat" aria-live="polite"></div>
+      </div>
+<div class="final-cta">
+        <p>Your career plan can start in two minutes.</p>
+        <button class="btn btn-grad js-scroll-signin">Get started free</button>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= ONBOARDING ================= -->
+  <section id="onboarding" class="onboard" hidden></section>
+
+  <!-- ================= APP ================= -->
+  <div id="app" class="app" hidden>
+    <aside class="side" id="side">
+      <a class="brand" href="#/chat"><img src="/img/logo.png" alt=""><span>Skillora</span></a>
+      <nav class="nav" id="nav" aria-label="Main"></nav>
+      <div class="chats" id="chats"></div>
+      <div class="me" id="me"></div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        <h1 id="view-title"></h1>
+        <div class="topbar-right" id="topbar-right"></div>
+      </header>
+      <div id="view" class="view"></div>
+    </div>
+  </div>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+</body>
+</html>
