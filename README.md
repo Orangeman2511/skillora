@@ -100,8 +100,7 @@ Render's free plan deletes files whenever the app restarts, which is why live ac
 2. **Database Access → Add new database user:** username `skillora`, an auto-generated password (copy it), role "Read and write to any database".
 3. **Network Access → Add IP address → Allow access from anywhere** (`0.0.0.0/0`). Render's addresses change, so this is needed.
 4. **Clusters → Connect → Drivers:** copy the connection string and replace `<password>` with your password:
-   `mongodb+srv://skillora:YOURPASSWORD@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority`
-
+   Copy the connection string and put your password in place of <db_password>.
 ### Step 3: deploy on Render
 1. Sign up at https://render.com with GitHub, then **New → Web Service** and pick your `skillora` repo.
 2. Settings: Runtime **Node**, Build command `npm install`, Start command `npm start`, Instance type **Free**.
